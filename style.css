@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background-color: darkgreen;
+    color:rgb(250, 198, 178);;
+    padding: 60px;
+}
+
+main{
+    background-color: rgb(250, 198, 178);
+    padding: 60px;
+
+}
+
+h2{
+    border-left: 7px solid darkgreen;
+    font-style: italic;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+.figura{
+    /* border: 1px solid red; */
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-around;
+    width: 60%;
+    text-align: center;
+    
+    padding-top: 20px;
+    
+    
+}
+
+img{
+    justify-content: center;
+    
+}
+
+footer{
+    background-color: darkred;
+    color: white;
+    padding: 10px;
+    line-height: 2.0;
+}
+
+.rodape_paragrafo{
+    padding-left: 40px;
+}
+
+
+
